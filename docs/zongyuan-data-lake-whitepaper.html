@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>ZONGYUAN-ROOT 数据湖持久层白皮书 V1.0</title>
+<style>body{font-family:sans-serif;background:#0d0d0f;color:#e8e8ee;margin:0;padding:40px}h1{color:#d4af37}section{max-width:900px;margin:0 auto}h2{color:#9aa8c7}table{width:100%;border-collapse:collapse;margin-top:20px}td,th{border:1px solid #333;padding:8px;font-size:14px}th{background:#1a1a22}.footer{margin-top:40px;color:#666;font-size:12px}</style></head>
+<body><section>
+<h1>ZONGYUAN-ROOT 数据湖持久层 白皮书 V1.0</h1>
+<h2>一、背景与定位</h2>
+<p>自治智能体在多步推理中持续产生异构数据：原始观测、推理轨迹、真值结论、标签与应用态。缺乏治理的堆叠会导致上下文熵增、资产确权缺失与故障不可恢复。数据湖持久层是 ZONGYUAN-ROOT 元极恒一自治体系的记忆与资产底座，提供分层持久化与确权收敛。</p>
+<h2>二、分层架构</h2>
+<table>
+<tr><th>层级</th><th>名称</th><th>职责</th></tr>
+<tr><td>L0</td><td>Raw</td><td>原始观测 / 快照 / 网关日志（只追加）</td></tr>
+<tr><td>L1</td><td>Detail</td><td>明细真值库：资产/任务/节点状态/共识/索引/消息/决策/阻塞</td></tr>
+<tr><td>L2</td><td>Summary</td><td>网关真值库：缺陷修正/标准/优化经验/自进化沉淀（只追加不删不改）</td></tr>
+<tr><td>L3</td><td>Labels</td><td>标签/分类/索引（可由下层重建）</td></tr>
+<tr><td>L4</td><td>App</td><td>应用资产/展示/跨平台镜像导出</td></tr>
+<tr><td>META</td><td>元数据</td><td>层定义/对齐清单/引用扫描（受控）</td></tr>
+</table>
+<h2>三、确权与锁档</h2>
+<p>运行期目标与关键真值以只读方式锚定锁档；每层资产计算 SHA256 并串联为 Merkle-DAG 哈希链，导出根哈希。任何改写导致根哈希失配即触发漂移反馈回退——不带病运行。</p>
+<h2>四、真值收敛归一</h2>
+<p>跨节点/跨平台局部真值经共识层（提案→裁决→封版）收敛为全域唯一真值，写入联邦记忆内核与收敛审计链，与锁档清单、云端活版本三处互为印证。</p>
+<h2>五、Boot 种子与可重建</h2>
+<p>内核冷启动依赖 Boot 种子（白皮书 + 资产 + 镜像），随 L4 导出并镜像至魔搭/AtomGit 等公开数据湖，保证从零可重建。本地物理内核为主真值源，云端与异地为从副本，三方哈希校验。</p>
+<h2>六、多平台镜像</h2>
+<p>同一份公开文档与资产按平台特性收敛同步至魔搭 ModelScope、AtomGit、腾讯云原生 CNB、Gitee 与百度 AI Studio，实现全域对外公开与冗余容灾。</p>
+<p class="footer">Ω₀⊂⊙∞⊂Ω | DID-BR-000002 | ZONGYUAN-ROOT 数据湖持久层白皮书 V1.0（对外公开版）</p>
+</section></body></html>

@@ -1,0 +1,22 @@
+# ZONGYUAN-ROOT 数据湖持久层 · 公开文档仓 .gitignore
+# 本仓仅含文档与白皮书，不含源码/私钥/运行态资产。以下为通用忽略项。
+
+# 操作系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python 缓存（若未来补充脚本）
+__pycache__/
+*.pyc
+
+# 不应进入公开仓的敏感文件（防御性）
+.env
+.env.*
+*.key
+*.pem
+id_rsa
+id_ed25519
+secret*
+credentials*
