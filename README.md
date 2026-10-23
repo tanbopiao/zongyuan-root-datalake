@@ -57,3 +57,5 @@ ZONGYUAN-ROOT 元极恒一自治体系的**数据湖持久层**（Data Lake Pers
 ## 许可证
 
 [MIT](LICENSE) — 本文档与白皮书可自由阅读、转载、演绎，请保留确权标识与版权声明。
+
+> **DEPRECATED (2026-10-24)** → 内容并入 [ZONGYUAN-SHARED-DATALAKE](https://atomgit.com/zongyuangen/ZONGYUAN-SHARED-DATALAKE)（L3数据湖层主仓）。本仓转只读，禁止新提交。稳态规划见 REPO-STEADY-STATE-PLAN-V1.0-20261024.md。
