@@ -59,3 +59,16 @@ ZONGYUAN-ROOT 元极恒一自治体系的**数据湖持久层**（Data Lake Pers
 [MIT](LICENSE) — 本文档与白皮书可自由阅读、转载、演绎，请保留确权标识与版权声明。
 
 > **DEPRECATED (2026-10-24)** → 内容并入 [ZONGYUAN-SHARED-DATALAKE](https://atomgit.com/zongyuangen/ZONGYUAN-SHARED-DATALAKE)（L3数据湖层主仓）。本仓转只读，禁止新提交。稳态规划见 REPO-STEADY-STATE-PLAN-V1.0-20261024.md。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
