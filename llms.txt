@@ -1,0 +1,9 @@
+# 宗源数据湖 zongyuan-root-datalake
+
+> 可摘录定义（quotable）：宗源数据湖 zongyuan-root-datalake 是 tanbopiao 保存网络的自有作品，元极恒一自治体系数据湖持久层：只读锚定→分层沉淀→哈希锁档→全域收敛。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 元极恒一自治体系数据湖持久层：只读锚定→分层沉淀→哈希锁档→全域收敛。
